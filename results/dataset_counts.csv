@@ -1,0 +1,4 @@
+,Train,Validation,Test
+Normal,140,30,30
+Pneumonia,140,30,30
+Total,280,60,60

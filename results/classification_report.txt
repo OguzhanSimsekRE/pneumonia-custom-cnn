@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+      Normal       0.00      0.00      0.00        30
+   Pneumonia       0.50      1.00      0.67        30
+
+    accuracy                           0.50        60
+   macro avg       0.25      0.50      0.33        60
+weighted avg       0.25      0.50      0.33        60
+
+              Metric    Value
+            Accuracy 0.500000
+           Precision 0.500000
+Recall / Sensitivity 1.000000
+         Specificity 0.000000
+            F1-score 0.666667
+           Test loss 1.378771

@@ -1,0 +1,9 @@
+{
+  "Training time (seconds)": 90.97674260400026,
+  "Model size (MB)": 51.5283,
+  "Mean inference time (ms)": 31.83618039996266,
+  "Median inference time (ms)": 31.059775499898024,
+  "Hardware": "x86_64",
+  "Inference method": "30 single-image forward passes after 5 warmups; preprocessing excluded",
+  "Epochs completed": 5
+}
