@@ -46,4 +46,4 @@ The repository contains an inference-only version of the trained model, with the
 
 ## Google Colab Link
 
-https://colab.research.google.com/drive/1jmKG6BfmfHCdRERjJ2QyUSaIffqQEoS5?utm_source=chatgpt.com
+https://colab.research.google.com/drive/1jmKG6BfmfHCdRERjJ2QyUSaIffqQEoS5#scrollTo=68da1c42
