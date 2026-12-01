@@ -43,3 +43,7 @@ The Hugging Face Spaces deployment was attempted but did not complete because of
 Install the dependencies with `pip install -r requirements.txt` and run `python app.py` to launch the Gradio interface.
 
 The repository contains an inference-only version of the trained model, with the optimizer state removed to fit GitHub's browser upload limit. The original model size recorded in the efficiency measurements refers to the training checkpoint. The weights and architecture are unchanged.
+
+## Google Colab Link
+
+https://colab.research.google.com/drive/1jmKG6BfmfHCdRERjJ2QyUSaIffqQEoS5?utm_source=chatgpt.com
